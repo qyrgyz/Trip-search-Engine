@@ -1,0 +1,38 @@
+# Rust (backend/)
+backend/target/
+**/*.rs.bk
+
+# Flutter / Dart (app/)
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/.pub-cache/
+app/.pub/
+app/coverage/
+app/ios/Pods/
+app/android/.gradle/
+app/android/local.properties
+app/*.iml
+app/.idea/
+app/.metadata
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local data
+*.log
+postgres_data/
+valkey_data/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
